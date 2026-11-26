@@ -1,0 +1,566 @@
+{
+  "quizzes": [
+    {
+      "id": "quiz1",
+      "title": "Modulo 1 (30 domande)",
+      "questions": [
+        {
+          "id": "quiz1_q1",
+          "text": "In quale anno si tenne il Dartmouth Summer Research Project on Artificial Intelligence, che segnò la nascita formale dell'IA come campo di ricerca?",
+          "choices": [
+            { "text": "2016" },
+            { "text": "1935" },
+            { "text": "2002" },
+            { "text": "1955" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz1_q2",
+          "text": "Perché l'apprendimento supervisionato è particolarmente efficace per compiti come il riconoscimento di oggetti?",
+          "choices": [
+            { "text": "Perché richiede pochi esempi per funzionare correttamente" },
+            { "text": "Perché funziona solo con dati visivi e immagini" },
+            { "text": "Perché cattura pattern complessi senza regole esplicite" },
+            { "text": "Perché elimina completamente la possibilità di errore" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz1_q3",
+          "text": "Cosa significa dire che l'IA riguarda la 'simulazione' e non la 'riproduzione' dell'agire umano?",
+          "choices": [
+            { "text": "L'IA copia esattamente il cervello umano" },
+            { "text": "L'IA funziona con gli stessi principi e meccanismi caratterizzanti l'intelligenza umana" },
+            { "text": "L'IA riproduce comportamenti simili a quelli umani" },
+            { "text": "L'IA deve avere emozioni come gli umani" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz1_q4",
+          "text": "Su cosa si basa un modello di apprendimento automatico per riconoscere i gatti nelle immagini?",
+          "choices": [
+            { "text": "Su regole precise per identificare ogni gatto" },
+            { "text": "Su una definizione esplicita di tutte le razze di gatti" },
+            { "text": "Su un elenco completo di caratteristiche feline" },
+            { "text": "Su una competenza appresa dai dati che può generalizzare" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz1_q5",
+          "text": "Nel processo di apprendimento supervisionato, quale ruolo svolge l'errore?",
+          "choices": [
+            { "text": "Serve per modificare il modello e migliorarlo" },
+            { "text": "Viene ignorato durante il processo di apprendimento" },
+            { "text": "Determina quali esempi devono essere eliminati dal training" },
+            { "text": "Indica che il sistema deve essere completamente riprogrammato" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz1_q6",
+          "text": "Nei sistemi basati su regole, cosa costituisce il 'modello'?",
+          "choices": [
+            { "text": "L'insieme delle regole scritte da esseri umani" },
+            { "text": "Il risultato dell'esperienza accumulata dal sistema" },
+            { "text": "La capacità di apprendere dai dati" },
+            { "text": "Le regolarità estratte dagli esempi" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz1_q7",
+          "text": "Quale tipo di dato NON può avere una rappresentazione numerica univoca?",
+          "choices": [
+            { "text": "Le immagini digitali" },
+            { "text": "Il testo scritto" },
+            { "text": "I fenomeni naturali" },
+            { "text": "I suoni registrati" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz1_q8",
+          "text": "Cosa impara realmente un classificatore durante il processo di apprendimento?",
+          "choices": [
+            { "text": "Le parole chiave presenti nei testi" },
+            { "text": "Le etichette corrette di tutti i dati" },
+            { "text": "Una descrizione dettagliata di ogni esempio" },
+            { "text": "Una modalità per separare lo spazio" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz1_q9",
+          "text": "Qual è l’effetto di avere troppi pochi dati di addestramento o dati troppo simili tra loro in un sistema di apprendimento automatico?",
+          "choices": [
+            { "text": "Il sistema è più efficiente" },
+            { "text": "Il sistema è più accurato" },
+            { "text": "Il sistema produce risultati più veloci" },
+            { "text": "Il sistema fa fatica ad imparare e a generalizzare" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz1_q10",
+          "text": "Cosa succede quando un modello di apprendimento automatico utilizza centinaia di feature?",
+          "choices": [
+            { "text": "Le feature si riducono da sole a poche dimensioni" },
+            { "text": "La precisione dei calcoli diminuisce" },
+            { "text": "I dati vengono rappresentati in uno spazio multidimensionale" },
+            { "text": "Il modello diventa automaticamente inutilizzabile" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz1_q11",
+          "text": "Cosa significa che i dati devono essere 'rappresentativi'?",
+          "choices": [
+            { "text": "Devono coprire un insieme limitato di casi selezionati" },
+            { "text": "Devono descrivere un fenomeno nel modo più completo e realistico possibile" },
+            { "text": "Devono provenire esclusivamente da fonti recenti" },
+            { "text": "Devono includere solo esempi già verificati" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz1_q12",
+          "text": "La perdita di informazioni nella rappresentazione numerica è:",
+          "choices": [
+            { "text": "Un problema risolvibile con più memoria" },
+            { "text": "Un errore che può essere corretto" },
+            { "text": "Una condizione necessaria per il calcolo" },
+            { "text": "Un limite solo dei sistemi attuali" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz1_q13",
+          "text": "Quale caratteristica hanno in comune tutti i vettori che rappresentano le recensioni?",
+          "choices": [
+            { "text": "Sono ordinati cronologicamente" },
+            { "text": "Hanno valori numerici identici" },
+            { "text": "Hanno la stessa struttura e dimensioni" },
+            { "text": "Rappresentano lo stesso ristorante" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz1_q14",
+          "text": "Che cos'è un prodotto scalare?",
+          "choices": [
+            { "text": "Un sistema per eliminare componenti dai vettori" },
+            { "text": "Una tecnica per creare nuovi vettori complessi" },
+            { "text": "Un'operazione che riassume un vettore in un singolo numero" },
+            { "text": "Un metodo per separare i vettori in componenti" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz1_q15",
+          "text": "Quale strumento matematico permette di applicare più criteri contemporaneamente a tutti i dati?",
+          "choices": [
+            { "text": "Il prodotto scalare semplice" },
+            { "text": "I vettori unidimensionali" },
+            { "text": "Le funzioni non lineari" },
+            { "text": "Le matrici e il loro prodotto" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz1_q16",
+          "text": "Quando si raccolgono più vettori insieme in modo ordinato, quale struttura si ottiene?",
+          "choices": [
+            { "text": "Un albero" },
+            { "text": "Una matrice" },
+            { "text": "Un grafo" },
+            { "text": "Una lista" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz1_q17",
+          "text": "Come contribuisce ciascuna caratteristica al valore finale nel prodotto scalare?",
+          "choices": [
+            { "text": "Solo la prima caratteristica ha effetto" },
+            { "text": "Tutte contribuiscono in modo uguale e costante" },
+            { "text": "In proporzione al peso assegnato" },
+            { "text": "In base alla posizione nel vettore" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz1_q18",
+          "text": "Cosa rappresenta concettualmente un prodotto tra matrici?",
+          "choices": [
+            { "text": "Una semplice somma di valori" },
+            { "text": "Una trasformazione della rappresentazione" },
+            { "text": "Una copia dei dati originali" },
+            { "text": "Una divisione tra elementi corrispondenti" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz1_q19",
+          "text": "Cosa significa che una rete neurale 'impara'?",
+          "choices": [
+            { "text": "Che memorizza tutti i dati di training" },
+            { "text": "Che replica esattamente il cervello umano" },
+            { "text": "Che modifica i parametri per migliorare le prestazioni" },
+            { "text": "Che sviluppa coscienza artificiale autonoma" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz1_q20",
+          "text": "Perché il deep learning permette di costruire rappresentazioni più ricche e astratte?",
+          "choices": [
+            { "text": "Perché usa solo operazioni biologiche" },
+            { "text": "Perché elimina completamente i vettori" },
+            { "text": "Perché utilizza più strati di trasformazioni successive" },
+            { "text": "Perché richiede meno potenza di calcolo" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz1_q21",
+          "text": "L'embedding è il risultato finale del modello?",
+          "choices": [
+            { "text": "Sì, rappresenta l'output principale della rete" },
+            { "text": "Sì, ma solo nelle reti con più di tre layer" },
+            { "text": "No, è solo un effetto collaterale dell'addestramento" },
+            { "text": "No, è una rappresentazione intermedia utile al compito" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz1_q22",
+          "text": "Perché nel gradient descent si procede con piccoli passi ripetuti invece di fare un grande salto?",
+          "choices": [
+            { "text": "Per testare più valori possibili" },
+            { "text": "Per aumentare la complessità del modello" },
+            { "text": "Per risparmiare memoria del computer" },
+            { "text": "Per evitare di assestarsi su un minimo locale" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz1_q23",
+          "text": "Dove è contenuta tutta la conoscenza appresa da una rete neurale?",
+          "choices": [
+            { "text": "Nella struttura degli strati" },
+            { "text": "Nei parametri (pesi) della rete" },
+            { "text": "Nei dati di input forniti" },
+            { "text": "Nella funzione di attivazione" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz1_q24",
+          "text": "Quando avviene l'apprendimento in una rete neurale?",
+          "choices": [
+            { "text": "Continuamente durante tutto il ciclo di vita" },
+            { "text": "Solo nella fase di inizializzazione della rete" },
+            { "text": "Ogni volta che il modello viene utilizzato" },
+            { "text": "Durante il processo di addestramento dei parametri" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz1_q25",
+          "text": "Perché l'ordine delle parole deve essere incorporato nella rappresentazione vettoriale?",
+          "choices": [
+            { "text": "Per facilitare la memorizzazione" },
+            { "text": "Per aumentare la dimensione dei dati" },
+            { "text": "Perché il significato dipende dall'ordine" },
+            { "text": "Per ridurre i tempi di calcolo" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz1_q26",
+          "text": "Perché con un contesto corto la predizione risulta ambigua?",
+          "choices": [
+            { "text": "Il modello ha meno parametri disponibili" },
+            { "text": "Mancano informazioni per restringere le possibilità" },
+            { "text": "Il modello non è stato addestrato adeguatamente" },
+            { "text": "La temperatura è automaticamente più alta" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz1_q27",
+          "text": "Cosa NON cambia quando si estendono i modelli multimodali a compiti diversi?",
+          "choices": [
+            { "text": "La modalità di output generato" },
+            { "text": "Il tipo di input utilizzato" },
+            { "text": "Il principio di base dello spazio condiviso" },
+            { "text": "La natura dei dati considerati" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz1_q28",
+          "text": "Cosa permette al modello di cogliere relazioni semantiche come analogie o affinità di significato?",
+          "choices": [
+            { "text": "Regole grammaticali esplicite" },
+            { "text": "L'annotazione manuale dei dati" },
+            { "text": "Un dizionario di sinonimi predefinito" },
+            { "text": "La posizione nello spazio vettoriale appreso" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz1_q29",
+          "text": "Durante la predizione autoregressiva, il modello viene addestrato?",
+          "choices": [
+            { "text": "Dipende dalla lunghezza del contesto" },
+            { "text": "Sì, si addestra continuamente durante la predizione" },
+            { "text": "No, utilizza pesi già appresi precedentemente" },
+            { "text": "Sì, ma solo per le prime parole" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz1_q30",
+          "text": "Quali sono le due idee chiave che i Transformer combinano per trattare contesti lunghi e complessi?",
+          "choices": [
+            { "text": "Dividere il testo e analizzare solo frasi brevi" },
+            { "text": "Osservare l'intera sequenza e usare l'attenzione selettiva" },
+            { "text": "Elaborare sequenzialmente e ignorare token distanti" },
+            { "text": "Memorizzare tutto il contesto uniformemente senza distinzioni" }
+          ],
+          "correctIndexes": [1]
+        }
+      ]
+    },
+    {
+      "id": "quiz2",
+      "title": "Modulo 2 (20 domande)",
+      "questions": [
+        {
+          "id": "quiz2_q1",
+          "text": "Quale meccanismo determina quali parti del contesto pesano di più nella generazione del token successivo?",
+          "choices": [
+            { "text": "La frequenza nei dati" },
+            { "text": "Il meccanismo di attenzione" },
+            { "text": "La lunghezza del prompt" },
+            { "text": "L'ordine alfabetico dei token" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz2_q2",
+          "text": "Cosa fa realmente un sistema di apprendimento automatico invece di 'interpretare' o 'valutare significati'?",
+          "choices": [
+            { "text": "Applica regole logiche derivate dall'esperienza umana" },
+            { "text": "Confronta i dati con una base di conoscenza predefinita" },
+            { "text": "Calcola e ottimizza funzioni matematiche su correlazioni apprese" },
+            { "text": "Simula processi cognitivi umani attraverso reti neurali" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz2_q3",
+          "text": "Perché i modelli di apprendimento automatico vengono descritti come 'black box'?",
+          "choices": [
+            { "text": "Perché non esistono strumenti per analizzare i loro parametri" },
+            { "text": "Perché la struttura complessa rende difficile tradurre il calcolo interno" },
+            { "text": "Perché il loro funzionamento è mantenuto segreto dalle aziende" },
+            { "text": "Perché utilizzano algoritmi di crittografia avanzata" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz2_q4",
+          "text": "Come vengono selezionati i coautori in una citazione inventata dal modello?",
+          "choices": [
+            { "text": "In base alla probabilità condizionata" },
+            { "text": "Casualmente senza alcuna logica" },
+            { "text": "Verificando database accademici reali" },
+            { "text": "Usando solo nomi molto comuni" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz2_q5",
+          "text": "Quando un language model produce contenuto falso ma plausibile, quale approccio è necessario per comprendere questo tipo di errore?",
+          "choices": [
+            { "text": "Applicare gli stessi criteri di valutazione usati per gli errori umani" },
+            { "text": "Interpretarlo come una mancanza di informazione durante l'addestramento" },
+            { "text": "Sospendere l'idea di errore come difetto umano e analizzare i criteri matematici del sistema" },
+            { "text": "Considerarlo un malfunzionamento tecnico del software utilizzato" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz2_q6",
+          "text": "Cosa caratterizza una spiegazione meccanicistica di un modello di IA?",
+          "choices": [
+            { "text": "Descrive le rappresentazioni interne, i pesi e i passaggi computazionali" },
+            { "text": "Spiega l'utilità pratica del modello per gli utenti finali" },
+            { "text": "Fornisce una giustificazione etica delle decisioni del sistema" },
+            { "text": "Descrive il comportamento osservabile in termini di input e output" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz2_q7",
+          "text": "Che cos'è un bias nei sistemi di apprendimento automatico?",
+          "choices": [
+            { "text": "Una distorsione sistematica nelle associazioni apprese" },
+            { "text": "Un errore casuale nel funzionamento del modello" },
+            { "text": "Un malfunzionamento tecnico del sistema" },
+            { "text": "Una limitazione della capacità di calcolo" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz2_q8",
+          "text": "Cosa accade quando i testi generati da modelli precedenti vengono integrati nei dataset successivi?",
+          "choices": [
+            { "text": "I modelli diventano automaticamente più accurati e imparziali" },
+            { "text": "Le culture minoritarie acquisiscono maggiore visibilità nei dati" },
+            { "text": "Si produce un auto-rinforzo che consolida le rappresentazioni dominanti" },
+            { "text": "I bias vengono eliminati attraverso la diversificazione automatica" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz2_q9",
+          "text": "Quale tipo di errore può passare inosservato quando riceviamo risposte dall'AI?",
+          "choices": [
+            { "text": "Errori di formattazione del testo" },
+            { "text": "Errori di calcolo numerici" },
+            { "text": "Errori di sintassi evidenti" },
+            { "text": "Errori plausibili e ben argomentati" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz2_q10",
+          "text": "Nell'esempio delle recensioni di prodotti, perché il modello genera testi prevalentemente positivi?",
+          "choices": [
+            { "text": "Ha appreso correlazioni da dati prevalentemente positivi" },
+            { "text": "È stato programmato per promuovere i prodotti" },
+            { "text": "È stato censurato per evitare critiche" },
+            { "text": "Non riesce a riconoscere aspetti negativi" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz2_q11",
+          "text": "Cosa si intende con l'espressione 'bias culturale' nei language model?",
+          "choices": [
+            { "text": "Sbilanciamenti numerici casuali presenti nei dataset utilizzati" },
+            { "text": "Preferenze esplicite inserite dai programmatori del modello" },
+            { "text": "Errori tecnici nella programmazione degli algoritmi di addestramento" },
+            { "text": "Distorsioni derivanti dalla rappresentazione diseguale di culture e valori nei dati" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz2_q12",
+          "text": "Cosa produce l'effetto di competenza quando interagiamo con modelli generativi?",
+          "choices": [
+            { "text": "La complessità degli algoritmi" },
+            { "text": "La quantità di dati utilizzati" },
+            { "text": "La fluidità e coerenza argomentativa" },
+            { "text": "La velocità di elaborazione" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz2_q13",
+          "text": "Quali strumenti possono essere considerati esempi pratici di accountability secondo l'AI Act?",
+          "choices": [
+            { "text": "Esclusivamente contratti con fornitori di IA" },
+            { "text": "Delibere, policies, analisi del rischio e formazione" },
+            { "text": "Unicamente audit annuali obbligatori" },
+            { "text": "Solo certificazioni rilasciate da enti esterni" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz2_q14",
+          "text": "In quali ambiti un sistema di intelligenza artificiale è qualificato come ad alto rischio secondo il Regolamento?",
+          "choices": [
+            { "text": "Comunicazione, trasporti, energia e agricoltura" },
+            { "text": "Commercio, turismo, sport e cultura" },
+            { "text": "Lavoro, sanità, istruzione e sicurezza pubblica" },
+            { "text": "Marketing, pubblicità, social media e intrattenimento" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz2_q15",
+          "text": "Nel sistema giudiziario italiano, quale funzione può svolgere l'intelligenza artificiale?",
+          "choices": [
+            { "text": "Può interpretare autonomamente le leggi e prendere decisioni" },
+            { "text": "Può sostituire il giudice nella valutazione delle prove" },
+            { "text": "Ha un ruolo esclusivamente ausiliario per il magistrato" },
+            { "text": "Può emettere sentenze in casi di minore importanza" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz2_q16",
+          "text": "Chi è il deployer secondo la definizione dell'AI Act?",
+          "choices": [
+            { "text": "Chi sviluppa sistemi di IA per il mercato europeo" },
+            { "text": "Chi importa sistemi di IA da fornitori extra-UE" },
+            { "text": "Chi utilizza un sistema di IA sotto la propria autorità" },
+            { "text": "Chi rappresenta fornitori non stabiliti nell'Unione Europea" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz2_q17",
+          "text": "Secondo il testo, cosa devono sapere gli utenti quando interagiscono con sistemi di intelligenza artificiale?",
+          "choices": [
+            { "text": "Che stanno interagendo con un sistema di IA" },
+            { "text": "Il costo esatto del servizio utilizzato" },
+            { "text": "Il nome dell'azienda che fornisce il servizio" },
+            { "text": "La nazionalità dei server utilizzati" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz2_q18",
+          "text": "Nel mondo del lavoro, quali obblighi impone la legge italiana per l'uso dell'intelligenza artificiale?",
+          "choices": [
+            { "text": "Uso illimitato senza informare i dipendenti" },
+            { "text": "Sostituzione automatica dei lavoratori con sistemi di IA" },
+            { "text": "Nessun obbligo specifico per i datori di lavoro" },
+            { "text": "Trasparenza e rispetto della dignità dei lavoratori" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz2_q19",
+          "text": "Quali sono le due esigenze principali che l'AI Act vuole soddisfare secondo il testo?",
+          "choices": [
+            { "text": "Certezza del mercato interno e tutela dei valori fondamentali" },
+            { "text": "Riduzione dei costi e aumento della produttività" },
+            { "text": "Competitività globale e supremazia tecnologica" },
+            { "text": "Protezione ambientale e sostenibilità energetica" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz2_q20",
+          "text": "Come viene definito il distributore nell'ambito dell'AI Act?",
+          "choices": [
+            { "text": "Chi utilizza sistemi di IA per scopi professionali interni" },
+            { "text": "Chi distribuisce sistemi di IA all'esterno dell'Unione" },
+            { "text": "Chi facilita l'accesso al sistema di IA sul mercato UE" },
+            { "text": "Chi sviluppa e testa sistemi di IA per il mercato" }
+          ],
+          "correctIndexes": [2]
+        }
+      ]
+    }
+  ]
+}

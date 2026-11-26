@@ -90,24 +90,29 @@ async function loadAvailableDatasets() {
             description: "Domande su Aspetti economici, etici, sociali e legali connessi allo svolgimento della professione informatica."
         },
         {
+            name: "quizzes_aspetticybersec.json",
+            title: "Aspetti org. e gest. della cybersecurity (F680S-)",
+            description: "Domande su Aspetti organizzativi e gestionali della cybersecurity"
+        },
+        {
             name: "quizzes_sisbio.json",
             title: "Sistemi biometrici (F680R-)",
             description: "Domande su Sistemi biometrici."
         },
         {
-            name: "quiz_compBiometria.json",
+            name: "quizzes_compBiometria.json",
             title: "Complementi di biometria (F2Y0F-)",
             description: "Domande su Complementi di biometria."
         },
         {
-            name: "quiz_industrial.json",
-            title: "Industrial Systems",
-            description: "Domande su industrial systems."
+            name: "quizzes_intsystems.json",
+            title: "Intelligent systems for industry (FBA0BS-)",
+            description: "Domande su intelligent systems for industry, supply chain and environment"
         },
         {
-            name: "aspetti_cybersec.json",
-            title: "Aspetti org. e gest. della cybersecurity (F680S-)",
-            description: "Domande su Aspetti organizzativi e gestionali della cybersecurity"
+            name: "quizzes_ailiteracy.json",
+            title: "AI Literacy",
+            description: "Domande su AI Literacy"
         }
     ];
 
