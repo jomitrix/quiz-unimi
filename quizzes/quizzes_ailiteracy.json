@@ -561,6 +561,56 @@
           "correctIndexes": [2]
         }
       ]
+    },
+    {
+      "id": "quiz3",
+      "title": "Modulo 3 [Partial]",
+      "questions": [
+        {
+          "id": "quiz3_q1",
+          "text": "Quale aspetto può essere influenzato negativamente quando si utilizzano modelli remoti?",
+          "choices": [
+            { "text": "La capacità di generare contenuti multimodali" },
+            { "text": "La qualità delle risposte generate" },
+            { "text": "Il tempo di risposta per la connessione" },
+            { "text": "L'accuratezza nell'elaborazione del testo" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz3_q2",
+          "text": "Quali tecniche vengono utilizzate per ottenere modelli specializzati da modelli general-purpose?",
+          "choices": [
+            { "text": "Fine-tuning e domain adaptation" },
+            { "text": "Solo la traduzione automatica" },
+            { "text": "Unicamente l'aumento della VRAM" },
+            { "text": "Esclusivamente la compressione dei parametri" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz3_q3",
+          "text": "Quale caratteristica distingue i modelli multimodali dai modelli di AI generativa tradizionali?",
+          "choices": [
+            { "text": "Possono elaborare testo, immagini, audio e video" },
+            { "text": "Richiedono connessione internet obbligatoria" },
+            { "text": "Utilizzano meno risorse computazionali" },
+            { "text": "Sono disponibili solo in modalità locale" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz3_q4",
+          "text": "Quali formati di file sono comunemente utilizzati per il rilascio di modelli open-weights?",
+          "choices": [
+            { "text": ".jpg, .png e .svg" },
+            { "text": ".pt, .bin e .gguf" },
+            { "text": ".doc, .pdf e .txt" },
+            { "text": ".mp3, .wav e .flac" }
+          ],
+          "correctIndexes": [1]
+        }
+      ]
     }
   ]
 }
