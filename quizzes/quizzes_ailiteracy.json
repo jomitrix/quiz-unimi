@@ -561,6 +561,232 @@
           "correctIndexes": [2]
         }
       ]
+    },
+    {
+      "id": "quiz3",
+      "title": "Modulo 3 (20 domande)",
+      "questions": [
+        {
+          "id": "quiz3_q1",
+          "text": "Quale vantaggio offre l'AI Generativa nella creazione di contenuti visivi?",
+          "choices": [
+            { "text": "Genera contenuti da descrizioni testuali" },
+            { "text": "Richiede competenze di programmazione avanzate" },
+            { "text": "Crea solo contenuti in bianco e nero" },
+            { "text": "Funziona solo con immagini esistenti" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz3_q2",
+          "text": "Cosa significa che un benchmark deve essere 'resistente al gaming'?",
+          "choices": [
+            { "text": "Deve essere divertente come un gioco" },
+            { "text": "Non può essere aggirato senza migliorare le reali capacità" },
+            { "text": "Deve usare elementi di gamification" },
+            { "text": "Deve includere domande sui videogiochi" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz3_q3",
+          "text": "Quale metodo viene consigliato per ottenere risultati ottimali con gli LLM?",
+          "choices": [
+            { "text": "Utilizzare prompt molto generici" },
+            { "text": "Accettare sempre la prima versione" },
+            { "text": "Utilizzare un contesto ampio" },
+            { "text": "Applicare un processo iterativo di revisione" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz3_q4",
+          "text": "Quale precauzione è fondamentale quando si utilizzano soluzioni cloud per l'analisi di documenti?",
+          "choices": [
+            { "text": "Limitare la dimensione dei documenti" },
+            { "text": "Verificare la privacy e sicurezza dei dati" },
+            { "text": "Caricare solo file in formato PDF" },
+            { "text": "Utilizzare solo connessioni veloci" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz3_q5",
+          "text": "Cosa testano i benchmark HellaSwag e Winograd Schema Challenge?",
+          "choices": [
+            { "text": "Il ragionamento e il senso comune" },
+            { "text": "La capacità di traduzione multilingue" },
+            { "text": "La conoscenza di fatti storici" },
+            { "text": "La velocità di generazione del testo" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz3_q6",
+          "text": "Qual è la durata tipica dei video generabili con gli attuali strumenti di Gen AI?",
+          "choices": [
+            { "text": "30-60 secondi" },
+            { "text": "1-5 minuti" },
+            { "text": "5-10 minuti" },
+            { "text": "10-30 secondi" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz3_q7",
+          "text": "Cosa si intende per approccio 'zero-shot' nel prompt engineering?",
+          "choices": [
+            { "text": "Suddividere il compito in più fasi" },
+            { "text": "Utilizzare istruzioni di sistema complesse" },
+            { "text": "Fornire solo la richiesta senza esempi" },
+            { "text": "Includere molteplici esempi di output" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz3_q8",
+          "text": "Quale rischio si corre fornendo troppi esempi in un prompt few-shot?",
+          "choices": [
+            { "text": "Il modello rifiuta di processare la richiesta" },
+            { "text": "La qualità delle risposte migliora sempre" },
+            { "text": "Il modello potrebbe confondersi o memorizzare solo quei casi" },
+            { "text": "Il tempo di risposta aumenta esponenzialmente" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz3_q9",
+          "text": "Cosa sono i 'modelli di reasoning' menzionati nel testo?",
+          "choices": [
+            { "text": "Modelli ottimizzati per usare implicitamente catene di ragionamento" },
+            { "text": "Modelli che funzionano solo con dati numerici" },
+            { "text": "Modelli che non possono spiegare le loro risposte" },
+            { "text": "Modelli che richiedono sempre esempi espliciti" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz3_q10",
+          "text": "Perché è importante utilizzare etichette e delimitatori nella struttura di un prompt?",
+          "choices": [
+            { "text": "Per aumentare la sicurezza dei dati sensibili" },
+            { "text": "Per rispettare le policy aziendali obbligatorie" },
+            { "text": "Per distinguere chiaramente tra task, istruzioni ed esempi" },
+            { "text": "Per rendere il prompt più lungo e dettagliato" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz3_q11",
+          "text": "Perché l'output strutturato è importante nell'utilizzo dell'AI?",
+          "choices": [
+            { "text": "Facilita l'integrazione con altri sistemi e riduce gli errori" },
+            { "text": "Aumenta la lunghezza delle risposte generate" },
+            { "text": "Rende le risposte più creative e originali" },
+            { "text": "Permette al modello di rispondere più velocemente" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz3_q12",
+          "text": "Quale formato è particolarmente utile per strutturare prompt con contenuti tecnici o codice?",
+          "choices": [
+            { "text": "HTML con tag inline" },
+            { "text": "Formato JSON esclusivamente" },
+            { "text": "Solo testo semplice senza formattazione" },
+            { "text": "Markdown con triple backtick" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz3_q13",
+          "text": "Qual è l'obiettivo formativo principale dell'uso di LLM nei casi d'uso presentati?",
+          "choices": [
+            { "text": "Eliminare la necessità di revisione" },
+            { "text": "Esporre alternative in modo tracciabile e responsabile" },
+            { "text": "Sostituire completamente l'esperto umano" },
+            { "text": "Massimizzare la velocità a ogni costo" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz3_q14",
+          "text": "Quali elementi deve separare l'output strutturato richiesto all'LLM in un contesto di image-to-text per l'analisi testuale?",
+          "choices": [
+            { "text": "Parole chiave, abstract e bibliografia" },
+            { "text": "Introduzione, corpo del testo e conclusione" },
+            { "text": "Titolo, autore, data e luogo di pubblicazione" },
+            { "text": "Trascrizione diplomatica, normalizzazione, note critiche, riferimenti e confidenza" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz3_q15",
+          "text": "Quale approccio viene adottato per compiti sensibili come la revisione di protocolli?",
+          "choices": [
+            { "text": "Human-in-the-loop con revisione clinica" },
+            { "text": "Delegazione a sistemi esperti tradizionali" },
+            { "text": "Automazione completa senza supervisione" },
+            { "text": "Validazione solo a posteriori" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz3_q16",
+          "text": "Quali sono esempi di strumenti cloud che offrono assistenza AI integrata per il coding?",
+          "choices": [
+            { "text": "GitHub Copilot e GitLab Duo" },
+            { "text": "MongoDB e PostgreSQL" },
+            { "text": "Docker e Kubernetes" },
+            { "text": "Jenkins e Travis CI" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz3_q17",
+          "text": "Qual è il ruolo principale dell'LLM nel dialogo filosofico secondo il modulo?",
+          "choices": [
+            { "text": "Fornire risposte definitive e verità filosofiche" },
+            { "text": "Memorizzare automaticamente tutte le argomentazioni" },
+            { "text": "Porre domande e sollecitare chiarificazioni" },
+            { "text": "Sostituire completamente il giudizio dell'esperto" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz3_q18",
+          "text": "Quali precauzioni sono indispensabili quando si lavora con materiali sensibili o inediti?",
+          "choices": [
+            { "text": "Pubblicazione immediata online" },
+            { "text": "Condivisione sui social media" },
+            { "text": "Minimizzazione, anonimizzazione e logging" },
+            { "text": "Archiviazione su cloud pubblico" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz3_q19",
+          "text": "Quale tecnica di prompt viene utilizzata per la codifica terminologica con ICD/SNOMED?",
+          "choices": [
+            { "text": "Prompt generici senza struttura" },
+            { "text": "Few-shot con schemi di output vincolati" },
+            { "text": "Chain-of-thought reasoning complesso" },
+            { "text": "Zero-shot learning senza esempi" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz3_q20",
+          "text": "Quali strumenti di Business Intelligence offrono assistenza AI integrata per analisi dati?",
+          "choices": [
+            { "text": "Excel e Google Sheets" },
+            { "text": "MySQL e Oracle" },
+            { "text": "Copilot in Power BI e Tableau Pulse" },
+            { "text": "Git e SVN" }
+          ],
+          "correctIndexes": [2]
+        }
+      ]
     }
   ]
 }
