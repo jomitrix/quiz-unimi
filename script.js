@@ -95,6 +95,11 @@ async function loadAvailableDatasets() {
             description: "Domande su Aspetti organizzativi e gestionali della cybersecurity"
         },
         {
+            name: "quizzes_dirittopenale.json",
+            title: "Diritto penale dell'informatica (F680A-)",
+            description: "Domande su Diritto penale dell'informatica (principi penali, struttura del reato, reati informatici, diritto d'autore su software/banche dati e privacy GDPR)."
+        },
+        {
             name: "quizzes_sisbio.json",
             title: "Sistemi biometrici (F680R-)",
             description: "Domande su Sistemi biometrici."

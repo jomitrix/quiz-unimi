@@ -1,0 +1,1442 @@
+{
+  "quizzes": [
+    {
+      "id": "quiz1",
+      "title": "Modulo 1 - Principi fondamentali del diritto penale (20 domande)",
+      "questions": [
+        {
+          "id": "quiz1_q1",
+          "text": "Secondo la teoria retributiva sugli scopi della pena, qual è la funzione principale della sanzione penale?",
+          "choices": [
+            { "text": "Rieducare il condannato favorendone il reinserimento sociale" },
+            { "text": "Ripagare l'autore del reato con un male proporzionato per ristabilire l'ordine violato" },
+            { "text": "Neutralizzare il soggetto pericoloso mediante la detenzione prolungata" },
+            { "text": "Promuovere l'adesione spontanea della collettività ai valori giuridici" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz1_q2",
+          "text": "Quale duplice funzione svolge la pena secondo la teoria general-preventiva?",
+          "choices": [
+            { "text": "Risocializzazione e neutralizzazione del reo" },
+            { "text": "Proporzione e compensazione verso la vittima" },
+            { "text": "Intimidazione e orientamento culturale" },
+            { "text": "Prevenzione del danno economico e riparazione civile" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz1_q3",
+          "text": "Nella teoria special-preventiva, quando si ricorre alla neutralizzazione (ad esempio il carcere duro)?",
+          "choices": [
+            { "text": "Quando non risultano realizzabili né la risocializzazione né l'intimidazione" },
+            { "text": "In tutti i casi di reato colposo commessi da un soggetto incensurato" },
+            { "text": "Esclusivamente per le contravvenzioni punite con ammenda" },
+            { "text": "Ogni volta che la vittima rifiuta la compensazione economica" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz1_q4",
+          "text": "Nella teoria special-preventiva, quale modalità mira a favorire il reinserimento del reo nella società nel rispetto della legge penale?",
+          "choices": [
+            { "text": "L'orientamento culturale" },
+            { "text": "La compensazione" },
+            { "text": "La neutralizzazione" },
+            { "text": "La risocializzazione" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz1_q5",
+          "text": "Quali sono i tre principali principi costituzionali che guidano la selezione dei reati?",
+          "choices": [
+            { "text": "Uguaglianza, pubblicità e speditezza" },
+            { "text": "Offensività, sussidiarietà e proporzione" },
+            { "text": "Analogia, retroattività e presunzione" },
+            { "text": "Imparzialità, efficienza e discrezionalità" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz1_q6",
+          "text": "Che cosa esprime il principio di sussidiarietà nella selezione dei reati?",
+          "choices": [
+            { "text": "La necessità di utilizzare il diritto penale solo come extrema ratio" },
+            { "text": "L'obbligo di punire anche condotte innocue se contrarie alla morale" },
+            { "text": "La possibilità per il giudice di creare nuove fattispecie di reato" },
+            { "text": "La prevalenza della pena pecuniaria su quella detentiva in ogni caso" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz1_q7",
+          "text": "Cosa impone il principio di offensività?",
+          "choices": [
+            { "text": "Di applicare sempre il massimo della pena edittale" },
+            { "text": "Di estendere la legge penale ai casi simili non previsti" },
+            { "text": "Di punire solo fatti lesivi o pericolosi per beni giuridici" },
+            { "text": "Di giudicare il reato solo in presenza di un danno patrimoniale" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz1_q8",
+          "text": "Che cosa sancisce il principio di proporzione nella selezione dei reati?",
+          "choices": [
+            { "text": "La necessità di una sanzione identica per tutti i delitti" },
+            { "text": "L'applicazione della pena solo se il reo confessa" },
+            { "text": "La sostituibilità automatica della detenzione con la multa" },
+            { "text": "Un equilibrio tra gravità del fatto e sanzione prevista" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz1_q9",
+          "text": "Quale tra i seguenti NON è un corollario del principio di legalità?",
+          "choices": [
+            { "text": "Riserva di legge" },
+            { "text": "Determinatezza" },
+            { "text": "Analogia in malam partem" },
+            { "text": "Precisione" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz1_q10",
+          "text": "Quale corollario del principio di legalità stabilisce che solo la legge formale o materiale può creare reati e pene?",
+          "choices": [
+            { "text": "Riserva di legge" },
+            { "text": "Tassatività" },
+            { "text": "Determinatezza" },
+            { "text": "Precisione" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz1_q11",
+          "text": "A cosa serve il corollario della determinatezza della norma penale?",
+          "choices": [
+            { "text": "A consentire al giudice di adattare la fattispecie a qualsiasi caso analogo" },
+            { "text": "Ad evitare una discrezionalità eccessiva del giudice rendendo la norma chiara e definita" },
+            { "text": "A permettere l'applicazione retroattiva delle leggi più severe" },
+            { "text": "A garantire la competenza esclusiva del giudice di pace" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz1_q12",
+          "text": "Cosa richiede il corollario della precisione nel principio di legalità?",
+          "choices": [
+            { "text": "Che la pena sia sempre espressa in mesi anziché in anni" },
+            { "text": "Che la norma sia formulata solo in linguaggio tecnico riservato agli avvocati" },
+            { "text": "Che la norma rinvii interamente a regolamenti amministrativi" },
+            { "text": "Che la norma sia formulata in modo comprensibile sia per il cittadino sia per il giudice" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz1_q13",
+          "text": "Da quale principio discende direttamente il divieto di analogia in malam partem?",
+          "choices": [
+            { "text": "Dal principio di sussidiarietà" },
+            { "text": "Dal principio di tassatività, a sua volta corollario del principio di legalità" },
+            { "text": "Dal principio di offensività" },
+            { "text": "Dal principio di proporzione della pena" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz1_q14",
+          "text": "Che cosa implica il divieto di analogia in malam partem?",
+          "choices": [
+            { "text": "Che una norma penale non può essere applicata analogicamente in senso sfavorevole al reo" },
+            { "text": "Che il giudice non può interpretare alcuna legge penale senza intervento della Corte costituzionale" },
+            { "text": "Che una norma penale può essere estesa a casi simili purché approvata dal PM" },
+            { "text": "Che non è mai ammessa l'applicazione di una legge più favorevole al reo" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz1_q15",
+          "text": "In base al principio di irretroattività della legge penale (art. 25 Cost.), quando la legge penale non può applicarsi?",
+          "choices": [
+            { "text": "A fatti commessi dopo l'abrogazione di un regolamento europeo" },
+            { "text": "A fatti anteriori alla sua entrata in vigore se favorevole al reo" },
+            { "text": "A fatti anteriori alla sua entrata in vigore se sfavorevole al reo" },
+            { "text": "A qualsiasi fatto commesso da cittadini stranieri" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz1_q16",
+          "text": "Quale tra le seguenti costituisce una regola o deroga prevista in tema di irretroattività della legge penale?",
+          "choices": [
+            { "text": "Una nuova legge sfavorevole si applica retroattivamente ai reati più gravi" },
+            { "text": "Se la nuova legge è più favorevole, si applica retroattivamente (art. 2 c.p.)" },
+            { "text": "I decreti legge convertiti non sono mai applicabili ai fatti successivi" },
+            { "text": "Le leggi penali ordinarie si applicano sempre retroattivamente se richieste dalla vittima" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz1_q17",
+          "text": "Quali altri casi rientrano tra le deroghe indicate in materia di successione delle leggi penali nel tempo?",
+          "choices": [
+            { "text": "Solo le leggi regionali e le ordinanze comunali" },
+            { "text": "I regolamenti ministeriali e le circolari interne" },
+            { "text": "Le sentenze di primo grado e gli accordi tra privati" },
+            { "text": "Le leggi eccezionali o temporanee e i decreti legge non convertiti" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz1_q18",
+          "text": "Cosa vieta il principio di colpevolezza (art. 27 Cost.) e come incide sulla responsabilità oggettiva?",
+          "choices": [
+            { "text": "Vieta di punire chi non ha dolo o colpa; la responsabilità oggettiva è incostituzionale salvo casi espressi interpretati alla luce della colpevolezza" },
+            { "text": "Vieta di punire i reati colposi; la responsabilità oggettiva è invece il criterio ordinario nei delitti" },
+            { "text": "Vieta la detenzione dei minorenni; la responsabilità oggettiva si applica solo alle contravvenzioni" },
+            { "text": "Vieta di applicare pene pecuniarie; la responsabilità oggettiva è sempre ammessa senza limiti" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz1_q19",
+          "text": "Quali fonti sovraordinate, ai sensi dell'art. 117 Cost., devono essere rispettate dallo Stato e dalle Regioni influenzando anche il diritto penale?",
+          "choices": [
+            { "text": "Circolari ministeriali, usi locali e giurisprudenza di merito" },
+            { "text": "Solo la Costituzione e le leggi regionali" },
+            { "text": "Costituzione, norme dell'UE e convenzioni internazionali" },
+            { "text": "Codici deontologici, prassi aziendali e regolamenti condominiali" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz1_q20",
+          "text": "Quale distinzione sussiste quanto alle pene previste per delitti e contravvenzioni?",
+          "choices": [
+            { "text": "I delitti sono puniti con arresto e ammenda; le contravvenzioni con reclusione e multa" },
+            { "text": "I delitti sono puniti con ergastolo, reclusione e multa; le contravvenzioni con arresto e ammenda" },
+            { "text": "Entrambe le categorie prevedono solo pene detentive senza pene pecuniarie" },
+            { "text": "Le contravvenzioni possono essere punite anche con l'ergastolo nei casi più gravi" }
+          ],
+          "correctIndexes": [1]
+        }
+      ]
+    },
+    {
+      "id": "quiz2",
+      "title": "Modulo 2 - Struttura del reato, tentativo e cause di giustificazione (22 domande)",
+      "questions": [
+        {
+          "id": "quiz2_q1",
+          "text": "Quali sono le tre fasi della teoria tripartita del reato nell'ordine corretto?",
+          "choices": [
+            { "text": "Colpevolezza, tipicità, punibilità" },
+            { "text": "Antigiuridicità, evento, sanzione" },
+            { "text": "Tipicità, antigiuridicità, colpevolezza" },
+            { "text": "Condotta, nesso causale, sentenza" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz2_q2",
+          "text": "Nella teoria tripartita, cosa verifica la fase dell'antigiuridicità?",
+          "choices": [
+            { "text": "Che il fatto tipico non sia giustificato da alcuna causa di giustificazione" },
+            { "text": "Che il soggetto abbia agito con dolo, colpa o preterintenzione" },
+            { "text": "Che la norma penale sia stata pubblicata in Gazzetta Ufficiale" },
+            { "text": "Che la condotta abbia prodotto un danno patrimoniale certo" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz2_q3",
+          "text": "Qual è la differenza tra un reato a forma libera e uno a forma vincolata?",
+          "choices": [
+            { "text": "Nel reato a forma libera la pena è scelta dal giudice; in quello a forma vincolata è fissa" },
+            { "text": "Nel reato a forma libera è sempre necessario il dolo specifico; in quello vincolato basta la colpa" },
+            { "text": "Nel reato a forma libera manca l'evento; in quello vincolato è richiesto sempre un evento mortale" },
+            { "text": "Nel reato a forma libera rileva solo l'evento lesivo; in quello a forma vincolata la legge descrive puntualmente la condotta" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz2_q4",
+          "text": "Quale coppia di esempi corrisponde correttamente a reato di mera condotta e reato di evento?",
+          "choices": [
+            { "text": "Omicidio (mera condotta) e violazione di domicilio (evento)" },
+            { "text": "Violazione di domicilio (mera condotta) e omicidio (evento)" },
+            { "text": "Furto (mera condotta) e omissione di soccorso (evento)" },
+            { "text": "Lesioni personali (mera condotta) e falsa testimonianza (evento)" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz2_q5",
+          "text": "Quando si configura un reato omissivo proprio?",
+          "choices": [
+            { "text": "Quando si verifica l'evento morte per non aver rispettato una posizione di garanzia" },
+            { "text": "Quando il soggetto compie un'azione vietata in modo colposo" },
+            { "text": "Quando il fatto tipico consiste nell'omissione di un'azione doverosa senza che sia necessario un evento lesivo" },
+            { "text": "Solo quando un pubblico ufficiale rifiuta di eseguire un ordine illegittimo" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz2_q6",
+          "text": "Nel reato omissivo improprio (commissivo mediante omissione), da cosa può derivare l'obbligo giuridico di impedire l'evento?",
+          "choices": [
+            { "text": "Da legge, contratto, attività pericolosa pregressa o posizione di garanzia" },
+            { "text": "Unicamente da un ordine verbale della polizia giudiziaria" },
+            { "text": "Da un generico dovere morale o di cortesia sociale" },
+            { "text": "Solo da una precedente sentenza penale di condanna" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz2_q7",
+          "text": "Secondo la teoria condizionalistica del nesso causale (art. 40 c.p.), quando una condotta è considerata causa dell'evento?",
+          "choices": [
+            { "text": "Solo quando è stata l'ultima azione compiuta temporalmente prima del fatto" },
+            { "text": "Solo quando è stata posta in essere con dolo intenzionale" },
+            { "text": "Quando il danno supera una determinata soglia economica" },
+            { "text": "Quando senza di essa l'evento non si sarebbe verificato" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz2_q8",
+          "text": "In cosa si differenziano i reati di danno dai reati di pericolo?",
+          "choices": [
+            { "text": "I reati di danno richiedono solo la condotta; i reati di pericolo richiedono sempre la morte della vittima" },
+            { "text": "I reati di danno richiedono la lesione effettiva del bene giuridico; quelli di pericolo bastano ad esporre il bene a rischio" },
+            { "text": "I reati di danno sono sempre contravvenzioni; quelli di pericolo sono sempre delitti" },
+            { "text": "I reati di pericolo non ammettono mai l'accertamento giudiziale" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz2_q9",
+          "text": "Qual è la caratteristica dei reati di pericolo concreto rispetto a quelli di pericolo astratto?",
+          "choices": [
+            { "text": "Il pericolo è presunto dal legislatore e non va mai verificato" },
+            { "text": "Si configurano solo in caso di lesione materiale già consumata" },
+            { "text": "Il giudice deve accertare caso per caso se vi è stato un effettivo pericolo" },
+            { "text": "Si applicano esclusivamente ai reati contro il patrimonio" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz2_q10",
+          "text": "Quale dei seguenti è un esempio di reato di pericolo astratto?",
+          "choices": [
+            { "text": "Il commercio di medicinali guasti" },
+            { "text": "L'omicidio volontario" },
+            { "text": "Il furto consumato" },
+            { "text": "Le lesioni personali gravi" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz2_q11",
+          "text": "Quali requisiti devono sussistere affinché sia punibile il delitto tentato (art. 56 c.p.)?",
+          "choices": [
+            { "text": "Mero pensiero criminoso e acquisto di un mezzo qualsiasi" },
+            { "text": "Idoneità della condotta e univocità del comportamento" },
+            { "text": "Verifica dell'evento lesivo e confessione dell'autore" },
+            { "text": "Compimento di atti preparatori anche equivoci" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz2_q12",
+          "text": "Qual è il trattamento previsto per i semplici atti preparatori (es. comprare del veleno senza ancora somministrarlo)?",
+          "choices": [
+            { "text": "Sono sempre puniti con la stessa pena del reato consumato" },
+            { "text": "Sono puniti come delitto tentato con pena dimezzata" },
+            { "text": "Sono puniti solo se configurano una contravvenzione colposa" },
+            { "text": "Non sono punibili" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz2_q13",
+          "text": "In quali due casi si configura un reato impossibile non punibile?",
+          "choices": [
+            { "text": "Mancanza di movente e assenza di testimoni" },
+            { "text": "Stato di necessità e legittima difesa" },
+            { "text": "Inidoneità dell'azione o inesistenza dell'oggetto" },
+            { "text": "Ignoranza della legge e colpa incosciente" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz2_q14",
+          "text": "Che differenza passa tra desistenza volontaria (art. 56 c. 3) e pentimento operoso (art. 56 c. 4)?",
+          "choices": [
+            { "text": "Nella desistenza il soggetto interrompe l'azione e non è punito per il tentativo; nel pentimento impedisce l'evento e ha la pena diminuita da 1/3 alla 1/2" },
+            { "text": "Nella desistenza la pena è diminuita di 1/3; nel pentimento il soggetto è totalmente esente da qualsiasi pena" },
+            { "text": "Entrambi escludono sempre la punibilità anche per i reati già commessi in precedenza" },
+            { "text": "La desistenza riguarda solo i reati colposi; il pentimento solo le contravvenzioni" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz2_q15",
+          "text": "Cosa comporta la presenza di una causa di giustificazione rispetto a un fatto tipico?",
+          "choices": [
+            { "text": "Rende il fatto atipico ma comunque sanzionabile penalmente" },
+            { "text": "Rende il fatto non antigiuridico e non punibile, pur restando tipico" },
+            { "text": "Riduce semplicemente la pena della metà" },
+            { "text": "Opera solo se il soggetto conosceva formalmente l'articolo di legge" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz2_q16",
+          "text": "Che cosa significa che le cause di giustificazione hanno rilevanza oggettiva?",
+          "choices": [
+            { "text": "Valgono solo se provate da una perizia tecnica" },
+            { "text": "Si applicano unicamente ai reati contro il patrimonio" },
+            { "text": "Escludono la pena solo per chi ha ideato il fatto" },
+            { "text": "Rendono il fatto oggettivamente lecito per tutti i partecipanti, anche se l'agente non le conosceva" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz2_q17",
+          "text": "Secondo l'art. 59 comma 4 c.p., cosa accade in caso di scriminante putativa dovuta ad errore colposo?",
+          "choices": [
+            { "text": "Il soggetto non è mai punibile in nessun caso" },
+            { "text": "Il soggetto risponde sempre del reato doloso pieno" },
+            { "text": "Il soggetto è punibile solo se il fatto è previsto come delitto colposo" },
+            { "text": "La pena è automaticamente aumentata fino al triplo" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz2_q18",
+          "text": "A quali condizioni il consenso dell'avente diritto esclude la punibilità?",
+          "choices": [
+            { "text": "Il diritto deve essere disponibile e il consenso valido, libero, consapevole e revocabile" },
+            { "text": "Il consenso deve essere sempre reso per atto notarile e irrevocabile" },
+            { "text": "Basta la tolleranza passiva della vittima anche per diritti indisponibili" },
+            { "text": "È sufficiente un consenso prestato sotto minaccia purché per fini sportivi" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz2_q19",
+          "text": "Quale dei seguenti casi esemplifica la scriminante dell'esercizio di un diritto o adempimento di un dovere?",
+          "choices": [
+            { "text": "Sfondare una porta per sfuggire a un incendio" },
+            { "text": "Arresto in flagranza da parte della polizia o critiche giornalistiche tutelate dalla libertà di stampa" },
+            { "text": "Reagire per errore a uno scherzo credendolo un'aggressione" },
+            { "text": "Interrompere un furto dopo aver forzato la serratura" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz2_q20",
+          "text": "Quando il pubblico ufficiale può invocare l'uso legittimo delle armi?",
+          "choices": [
+            { "text": "Per ottenere una confessione durante un interrogatorio" },
+            { "text": "In qualunque situazione di semplice disobbedienza verbale" },
+            { "text": "Anche fuori servizio per difendere un interesse patrimoniale privato" },
+            { "text": "Per adempiere a un dovere d'ufficio, respingere una violenza, vincere resistenza o impedire gravi delitti" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz2_q21",
+          "text": "Che cosa prevede la L. 36/2019 in tema di legittima difesa?",
+          "choices": [
+            { "text": "Elimina il requisito dell'offesa ingiusta e attuale" },
+            { "text": "Consente sempre la difesa anche quando l'aggressore è già fuggito" },
+            { "text": "Nei casi di intrusione in domicilio o luoghi di lavoro, la proporzione è presunta per legge" },
+            { "text": "Vieta l'uso di qualsiasi arma legittimamente detenuta" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz2_q22",
+          "text": "Quale requisito caratterizza lo stato di necessità rispetto alla difesa di un qualsiasi diritto?",
+          "choices": [
+            { "text": "Un pericolo attuale e grave alla persona, non causato volontariamente, non altrimenti evitabile e con fatto proporzionato" },
+            { "text": "Un'offesa ingiusta a un bene strettamente patrimoniale" },
+            { "text": "Un pericolo anche futuro purché causato volontariamente dall'agente" },
+            { "text": "L'assenza totale di proporzione tra il danno arrecato e il pericolo" }
+          ],
+          "correctIndexes": [0]
+        }
+      ]
+    },
+    {
+      "id": "quiz3",
+      "title": "Modulo 3 - Colpevolezza, errore, concorso e processo penale (30 domande)",
+      "questions": [
+        {
+          "id": "quiz3_q1",
+          "text": "Quali sono i presupposti della colpevolezza nel diritto penale?",
+          "choices": [
+            { "text": "Condotta commissiva e presenza di una querela" },
+            { "text": "Imputabilità e un criterio soggettivo (dolo, colpa o preterintenzione)" },
+            { "text": "Danno patrimoniale e recidiva dell'autore" },
+            { "text": "Assenza di scriminanti e flagranza di reato" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz3_q2",
+          "text": "Quale tra le seguenti è una causa di esclusione dell'imputabilità ai sensi dell'art. 85 c.p.?",
+          "choices": [
+            { "text": "Ignoranza evitabile della legge penale" },
+            { "text": "Semplice rabbia o gelosia momentanea" },
+            { "text": "Ubriachezza da caso fortuito o cronica" },
+            { "text": "Dolo eventuale" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz3_q3",
+          "text": "Quali sono i due requisiti costitutivi del dolo (art. 43 c.p.)?",
+          "choices": [
+            { "text": "Rappresentazione e volontà" },
+            { "text": "Imprudenza e imperizia" },
+            { "text": "Idoneità e univocità" },
+            { "text": "Prevedibilità e inevitabilità" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz3_q4",
+          "text": "Quando si configura il dolo diretto?",
+          "choices": [
+            { "text": "Quando l'agente accetta semplicemente il rischio del verificarsi dell'evento" },
+            { "text": "Quando l'agente non prevede l'evento ma avrebbe dovuto prevederlo" },
+            { "text": "Quando l'agente persegue uno scopo ulteriore non necessario alla consumazione" },
+            { "text": "Quando l'agente prevede come certo l'evento e lo accetta" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz3_q5",
+          "text": "Quale esempio illustra correttamente il dolo eventuale?",
+          "choices": [
+            { "text": "Dimenticare una candela accesa in casa" },
+            { "text": "Guida spericolata ad alta velocità in zona pedonale accettando il rischio dell'evento" },
+            { "text": "Omicidio premeditato" },
+            { "text": "Errore medico dovuto a mancanza di capacità tecnica" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz3_q6",
+          "text": "Cosa distingue il dolo specifico dal dolo generico?",
+          "choices": [
+            { "text": "Il dolo specifico richiede una finalità ulteriore rispetto all'evento tipico (es. scopo di profitto nel furto)" },
+            { "text": "Il dolo specifico si applica solo ai reati colposi" },
+            { "text": "Il dolo generico non richiede la volontà dell'evento tipico" },
+            { "text": "Il dolo specifico esclude la punibilità in caso di tentativo" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz3_q7",
+          "text": "Quale forma di comportamento colposo corrisponde alla mancanza di capacità tecnica o professionale?",
+          "choices": [
+            { "text": "Negligenza" },
+            { "text": "Imprudenza" },
+            { "text": "Imperizia" },
+            { "text": "Preterintenzione" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz3_q8",
+          "text": "Che cosa identifica la colpa specifica?",
+          "choices": [
+            { "text": "La violazione di regole non scritte ma socialmente attese" },
+            { "text": "La violazione di norme formali quali leggi, regolamenti, ordini o discipline" },
+            { "text": "L'accettazione consapevole del rischio di cagionare la morte altrui" },
+            { "text": "La mancata conoscenza di una norma penale incriminatrice" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz3_q9",
+          "text": "Quando si ha colpa cosciente?",
+          "choices": [
+            { "text": "Quando l'agente non prevede l'evento ma avrebbe dovuto prevederlo" },
+            { "text": "Quando l'agente vuole direttamente l'evento lesivo" },
+            { "text": "Quando l'agente cagiona un evento più grave di quello voluto" },
+            { "text": "Quando l'agente prevede l'evento ma crede di poterlo evitare" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz3_q10",
+          "text": "Quando un reato si definisce preterintenzionale?",
+          "choices": [
+            { "text": "Quando l'agente vuole un evento meno grave, ma ne causa uno più grave senza volerlo" },
+            { "text": "Quando l'agente causa un danno per pura disattenzione senza volere alcun illecito" },
+            { "text": "Quando l'agente commette più reati con una sola azione" },
+            { "text": "Quando l'agente crede per errore che esista una causa di giustificazione" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz3_q11",
+          "text": "Quali sono le due teorie interpretative sulla preterintenzione?",
+          "choices": [
+            { "text": "Teoria retributiva e teoria condizionalistica" },
+            { "text": "Dolo + responsabilità oggettiva e dolo + colpa" },
+            { "text": "Pericolo concreto e pericolo astratto" },
+            { "text": "Orientamento estensivo e orientamento restrittivo" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz3_q12",
+          "text": "Quando l'errore di diritto è penalmente rilevante?",
+          "choices": [
+            { "text": "Sempre quando riguarda la norma penale incriminatrice" },
+            { "text": "Mai, neppure se verte su elementi extrapenali" },
+            { "text": "Quando verte su elementi normativi extrapenali che incidono sulla rappresentazione del fatto" },
+            { "text": "Solo nei reati puniti con l'ergastolo" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz3_q13",
+          "text": "Qual è l'effetto dell'errore di fatto che incide sulla rappresentazione del fatto?",
+          "choices": [
+            { "text": "Aggrava sempre la pena del soggetto" },
+            { "text": "Esclude il dolo; se colposo, l'agente risponde solo se il reato è previsto anche come colposo" },
+            { "text": "È sempre irrilevante al pari dell'errore sul diritto scriminante" },
+            { "text": "Converte automaticamente il delitto in contravvenzione" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz3_q14",
+          "text": "L'errore sull'identità della vittima incide sulla responsabilità penale?",
+          "choices": [
+            { "text": "Sì, esclude sempre il dolo" },
+            { "text": "Sì, trasforma il reato in tentativo" },
+            { "text": "Sì, determina l'applicazione del reato impossibile" },
+            { "text": "No, il dolo resta; influisce solo sulle circostanze aggravanti o attenuanti legate alla persona offesa o al rapporto con il reo" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz3_q15",
+          "text": "Quando è scusabile l'ignoranza della legge penale?",
+          "choices": [
+            { "text": "Solo quando è inevitabile, cioè se l'agente non poteva in alcun modo conoscere la norma" },
+            { "text": "Sempre per i cittadini che non possiedono titoli giuridici" },
+            { "text": "Quando la norma è stata approvata da meno di dieci anni" },
+            { "text": "Mai, senza alcuna eccezione" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz3_q16",
+          "text": "Ai sensi dell'art. 133 c.p., da quali due parametri dipende la quantità di pena inflitta dal giudice?",
+          "choices": [
+            { "text": "Richiesta della vittima e pressione mediatica" },
+            { "text": "Durata delle indagini e numero di testimoni" },
+            { "text": "Gravità del reato (co. 1) e capacità a delinquere (co. 2)" },
+            { "text": "Valore di mercato dell'oggetto e nazionalità del reo" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz3_q17",
+          "text": "Quale distinzione caratterizza le circostanze generiche rispetto a quelle tipiche?",
+          "choices": [
+            { "text": "Le generiche si applicano solo ai reati informatici" },
+            { "text": "Le tipiche sono previste espressamente dalla legge; le generiche sono lasciate alla discrezionalità del giudice (art. 62-bis c.p.)" },
+            { "text": "Le generiche si estendono sempre a tutti i compartecipi; le tipiche mai" },
+            { "text": "Le tipiche producono sempre una riduzione fissa della metà della pena" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz3_q18",
+          "text": "Quale effetto hanno le circostanze oggettive rispetto a quelle soggettive nel concorso di persone?",
+          "choices": [
+            { "text": "Le oggettive non si estendono mai; le soggettive si estendono a tutti" },
+            { "text": "Entrambe si applicano solo al complice che ha commesso l'azione materiale" },
+            { "text": "Le soggettive (es. recidiva, intensità del dolo) valgono per tutti i compartecipi" },
+            { "text": "Le oggettive si estendono a tutti i compartecipi; le soggettive non si estendono agli altri" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz3_q19",
+          "text": "Nel concorso di reati, come viene punito il concorso formale (più reati con una sola azione od omissione)?",
+          "choices": [
+            { "text": "Con la pena prevista per il reato più grave aumentata fino al triplo" },
+            { "text": "Con il cumulo materiale aritmetico di tutte le pene" },
+            { "text": "Con la sola pena del reato meno grave" },
+            { "text": "Con l'estinzione del reato per messa alla prova" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz3_q20",
+          "text": "Che cos'è il reato continuato ai sensi dell'art. 81 c.p.?",
+          "choices": [
+            { "text": "Un reato che dura nel tempo senza interruzioni fisiche" },
+            { "text": "La commissione di un solo reato da parte di più persone" },
+            { "text": "La commissione di più reati nell'ambito di un medesimo disegno criminoso" },
+            { "text": "Un reato punito sia con pena detentiva che pecuniaria" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz3_q21",
+          "text": "Secondo l'art. 116 c.p., quando un concorrente può rispondere di un reato diverso da quello voluto?",
+          "choices": [
+            { "text": "Mai, perché manca del tutto il dolo specifico" },
+            { "text": "Purché il reato diverso sia conseguenza prevedibile della condotta criminosa dei complici (con pena diminuita se più grave)" },
+            { "text": "Solo se il reato diverso è una contravvenzione punita con ammenda" },
+            { "text": "Solo se i complici hanno firmato un accordo scritto preventivo" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz3_q22",
+          "text": "Quale soglia di pena inflitta o residua caratterizza l'affidamento in prova al servizio sociale?",
+          "choices": [
+            { "text": "Fino a 1 anno" },
+            { "text": "Fino a 2 anni" },
+            { "text": "Fino a 4 anni" },
+            { "text": "Fino a 3 anni" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz3_q23",
+          "text": "Quanti giorni di sconto prevede la liberazione anticipata ogni 6 mesi di pena?",
+          "choices": [
+            { "text": "45 giorni" },
+            { "text": "30 giorni" },
+            { "text": "60 giorni" },
+            { "text": "15 giorni" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz3_q24",
+          "text": "Dopo quale quota di pena è ammessa la semilibertà?",
+          "choices": [
+            { "text": "Dopo 1/3 della pena ordinaria o 10 anni per l'ergastolo" },
+            { "text": "Dopo 2/3 della pena ordinaria o 25 anni per l'ergastolo" },
+            { "text": "Dopo 1/2 della pena ordinaria o 20 anni per l'ergastolo" },
+            { "text": "Immediatamente se la pena è inferiore a 4 anni" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz3_q25",
+          "text": "Quale caratteristica distingue il rito abbreviato dal patteggiamento?",
+          "choices": [
+            { "text": "Il rito abbreviato prevede una riduzione di pena fino a 1/3 su accordo con il PM; il patteggiamento solo per pene pecuniarie" },
+            { "text": "Il rito abbreviato si basa sugli atti delle indagini con riduzione fissa di 1/3; il patteggiamento è un accordo tra PM e difesa (pena ≤ 5 anni) con riduzione fino a 1/3" },
+            { "text": "Entrambi saltano le indagini preliminari andando direttamente al dibattimento" },
+            { "text": "Il patteggiamento porta all'estinzione immediata del reato senza sentenza" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz3_q26",
+          "text": "Entro quanti giorni l'imputato può opporsi al decreto penale di condanna?",
+          "choices": [
+            { "text": "5 giorni" },
+            { "text": "30 giorni" },
+            { "text": "60 giorni" },
+            { "text": "15 giorni" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz3_q27",
+          "text": "Quale limite di pena caratterizza in via ordinaria la detenzione domiciliare e fino a quale soglia è estensibile a tutti?",
+          "choices": [
+            { "text": "Pena ≤ 4 anni (anche per soggetti vulnerabili); estensibile a tutti se pena ≤ 2 anni" },
+            { "text": "Pena ≤ 3 anni; estensibile a tutti se pena ≤ 1 anno" },
+            { "text": "Pena ≤ 5 anni; estensibile a tutti solo per reati colposi" },
+            { "text": "Pena ≤ 6 anni; estensibile a tutti dopo metà della pena" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz3_q28",
+          "text": "Qual è la differenza tra giudizio immediato e giudizio direttissimo?",
+          "choices": [
+            { "text": "L'immediato si applica solo ai reati con pena pecuniaria; il direttissimo solo ai delitti colposi" },
+            { "text": "Nel giudizio immediato si salta l'udienza preliminare per evidenza della prova; nel direttissimo si va direttamente al dibattimento dopo arresto in flagranza o confessione immediata" },
+            { "text": "Nel giudizio direttissimo è sempre previsto l'accordo tra PM e difesa sulla pena" },
+            { "text": "Entrambi richiedono la preventiva sospensione con lavori di pubblica utilità" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz3_q29",
+          "text": "Per quali reati è ammessa la sospensione del processo con Messa alla Prova (MAP) e cosa comporta l'esito positivo?",
+          "choices": [
+            { "text": "Reati con pena ≤ 6 anni; comporta la riduzione di 1/3 della pena" },
+            { "text": "Solo contravvenzioni; comporta la sostituzione con multa" },
+            { "text": "Reati puniti con pena ≤ 4 anni; comporta l'estinzione del reato" },
+            { "text": "Tutti i reati tranne i delitti informatici; comporta la detenzione domiciliare" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz3_q30",
+          "text": "Che cosa distingue il concorso materiale dal concorso formale di reati?",
+          "choices": [
+            { "text": "Il concorso materiale riguarda un solo reato; quello formale un disegno criminoso unico" },
+            { "text": "Il concorso materiale riguarda solo reati colposi; quello formale solo dolosi" },
+            { "text": "Nel concorso materiale si applica la sola pena del reato più grave senza aumenti" },
+            { "text": "Nel concorso materiale si commettono più reati con più azioni/omissioni (cumulo delle pene); nel formale con una sola azione/omissione" }
+          ],
+          "correctIndexes": [3]
+        }
+      ]
+    },
+    {
+      "id": "quiz4",
+      "title": "Modulo 4 - Reati informatici, frode, accesso abusivo e danneggiamento (25 domande)",
+      "questions": [
+        {
+          "id": "quiz4_q1",
+          "text": "Quale tra i seguenti elementi NON rientra nella definizione di reato informatico?",
+          "choices": [
+            { "text": "Richiede conoscenze informatiche" },
+            { "text": "Coinvolge un computer come oggetto o strumento" },
+            { "text": "Comporta un'aggressione tecnologica a beni già tutelati" },
+            { "text": "Può essere commesso esclusivamente da dipendenti della pubblica amministrazione" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz4_q2",
+          "text": "Nell'ambito della manipolazione informatica, quale tra questi è un esempio di manipolazione di output?",
+          "choices": [
+            { "text": "Alterazione delle vincite nelle scommesse" },
+            { "text": "Finta assunzione per ottenere uno stipendio" },
+            { "text": "Modifica di un software per incassare differenze" },
+            { "text": "Uso scorretto di un dispositivo hardware per alterare dati" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz4_q3",
+          "text": "Quale ruolo svolge la vittima nel reato di truffa (art. 640 c.p.)?",
+          "choices": [
+            { "text": "Un ruolo puramente passivo, in quanto l'errore riguarda un sistema informatico" },
+            { "text": "Un ruolo attivo: indotta in errore da artifizi o raggiri, compie un atto di disposizione patrimoniale" },
+            { "text": "Un ruolo marginale che non rileva per la configurazione del reato" },
+            { "text": "Un ruolo di garanzia verso l'integrità del sistema informatico" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz4_q4",
+          "text": "Nella frode informatica (art. 640-ter c.p.), a cosa equivale l'alterazione del risultato del sistema che produce un effetto ingannevole?",
+          "choices": [
+            { "text": "Alla causa di giustificazione del consenso" },
+            { "text": "Alla desistenza volontaria dell'agente" },
+            { "text": "All'errore della vittima nella truffa" },
+            { "text": "Alla punibilità del tentativo inidoneo" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz4_q5",
+          "text": "Nella frode informatica, l'inserimento di dati nuovi può essere penalmente rilevante?",
+          "choices": [
+            { "text": "Sì, se altera dati preesistenti" },
+            { "text": "No, rileva soltanto la cancellazione definitiva dell'hardware" },
+            { "text": "No, rileva solo se il sistema è spento" },
+            { "text": "Sì, ma unicamente se riguarda dati biometrici" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz4_q6",
+          "text": "Chi è l'operatore di sistema e quale effetto ha l'abuso di questa qualità nei reati informatici?",
+          "choices": [
+            { "text": "Un qualsiasi utente occasionale della rete; attenua la responsabilità penale" },
+            { "text": "Chi costruisce componenti hardware; esclude il dolo specifico" },
+            { "text": "Il magistrato competente per territorio; determina l'improcedibilità" },
+            { "text": "Chi ha controllo su tutte le fasi del trattamento informatico dei dati; l'abuso aggrava spesso i reati informatici" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz4_q7",
+          "text": "Ai sensi dell'art. 493-ter c.p., il solo possesso di una carta di pagamento falsificata o di provenienza illecita è sufficiente a integrare il reato?",
+          "choices": [
+            { "text": "No, è necessario almeno un tentativo di prelievo ATM" },
+            { "text": "Sì, anche senza utilizzarla, in quanto la norma tutela anticipatamente il bene giuridico" },
+            { "text": "No, occorre che sia stato arrecato un danno superiore a 1.000 euro" },
+            { "text": "Sì, ma solo se accompagnato dalla clonazione del PIN cartaceo" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz4_q8",
+          "text": "Quali strumenti rientrano nell'art. 493-ter c.p. per indebito utilizzo di strumenti di pagamento non in contanti?",
+          "choices": [
+            { "text": "Unicamente le carte di credito emesse da banche italiane" },
+            { "text": "Solo gli assegni circolari cartacei e le cambiali" },
+            { "text": "Carte di credito/debito/prepagate, valuta virtuale o moneta elettronica e altri strumenti alternativi al contante" },
+            { "text": "Esclusivamente le carte prepagate usa e getta" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz4_q9",
+          "text": "Quali sono le due condotte punite dall'art. 615-ter c.p. (accesso abusivo a sistema informatico)?",
+          "choices": [
+            { "text": "Introduzione abusiva e permanenza non autorizzata" },
+            { "text": "Danneggiamento hardware e intercettazione telefonica" },
+            { "text": "Duplicazione abusiva e vendita senza contrassegno" },
+            { "text": "Falsificazione di carte e truffa aggravata" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz4_q10",
+          "text": "Quale tra le tre interpretazioni del bene giuridico tutelato dall'art. 615-ter c.p. è oggi prevalente?",
+          "choices": [
+            { "text": "Il solo diritto di proprietà industriale sul server" },
+            { "text": "La libera concorrenza tra imprese digitali" },
+            { "text": "Il diritto d'autore sul codice sorgente" },
+            { "text": "La riservatezza dei dati, rafforzata dall'aggravante al comma 3 per sistemi di interesse pubblico, militare o sanitario" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz4_q11",
+          "text": "Cosa caratterizza la permanenza non autorizzata ex art. 615-ter c.p.?",
+          "choices": [
+            { "text": "È commessa solo da hacker esterni che forzano il firewall" },
+            { "text": "È tipica di soggetti interni che accedono inizialmente in modo lecito ma restano o agiscono oltre le autorizzazioni ricevute" },
+            { "text": "Richiede necessariamente la cancellazione dell'intero database aziendale" },
+            { "text": "Non è mai punibile se l'accesso è avvenuto con credenziali proprie" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz4_q12",
+          "text": "Nelle indagini per accesso abusivo a sistema informatico, con cosa coincide il luogo di consumazione rilevante per la competenza territoriale?",
+          "choices": [
+            { "text": "Con la sede legale della società proprietaria del cloud" },
+            { "text": "Con il luogo in cui ha sede il server remoto" },
+            { "text": "Con la postazione da cui parte l'accesso (es. casa del reo)" },
+            { "text": "Sempre con il Tribunale di Roma" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz4_q13",
+          "text": "Quale norma consente di estendere la responsabilità per accesso abusivo anche agli enti se il reato è commesso nel loro interesse?",
+          "choices": [
+            { "text": "D.lgs. 231/2001, art. 24-bis" },
+            { "text": "Art. 64-quater L. 633/1941" },
+            { "text": "Art. 133 c.p." },
+            { "text": "Art. 59 comma 4 c.p." }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz4_q14",
+          "text": "Che cosa ha stabilito la Cassazione nella Sentenza Savarese in tema di accesso abusivo?",
+          "choices": [
+            { "text": "Che il dipendente abilitato non commette mai reato se usa credenziali proprie" },
+            { "text": "Che la condotta è punibile solo se esiste un divieto scritto firmato dal dipendente" },
+            { "text": "Che l'accesso abusivo si configura solo dopo l'esportazione fisica dei file su chiavetta USB" },
+            { "text": "Che commette accesso abusivo chi accede con credenziali proprie, anche senza divieti espressi, ma per finalità estranee alle proprie mansioni" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz4_q15",
+          "text": "Quale tesi esprime l'orientamento estensivo (maggioritario, Sez. Un. 2011) richiamato in relazione alla Sentenza Casani?",
+          "choices": [
+            { "text": "L'accesso è sempre lecito finché eseguito da un soggetto abilitato" },
+            { "text": "Anche l'accesso di un soggetto abilitato può essere abusivo se realizzato per finalità diverse o illecite, contrario alla volontà (anche tacita) del titolare" },
+            { "text": "La permanenza abusiva si configura solo per soggetti esterni privi di credenziali" },
+            { "text": "L'eventuale illiceità può emergere soltanto nei reati commessi dopo l'accesso" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz4_q16",
+          "text": "Secondo la Sentenza Casani, cosa integra il reato ex art. 615-ter c.p.?",
+          "choices": [
+            { "text": "Il semplice utilizzo di un computer aziendale in pausa pranzo per leggere notizie" },
+            { "text": "La modifica del codice sorgente di un programma open source" },
+            { "text": "La condotta di chi, pur abilitato, accede o si mantiene nel sistema violando i limiti oggettivi (prescrizioni, prassi, regolamenti) imposti dal titolare" },
+            { "text": "L'accesso non protetto a una rete Wi-Fi pubblica senza password" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz4_q17",
+          "text": "Quale natura giuridica ha il reato previsto dall'art. 615-quater c.p. (detenzione e diffusione abusiva di codici di accesso)?",
+          "choices": [
+            { "text": "Reato di pericolo indiretto che richiede dolo specifico" },
+            { "text": "Reato di danno che richiede la lesione effettiva del patrimonio" },
+            { "text": "Contravvenzione punita esclusivamente con l'ammenda" },
+            { "text": "Reato colposo di evento" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz4_q18",
+          "text": "Nell'art. 615-quater c.p., quando rilevano solo i sistemi deputati alla raccolta di dati?",
+          "choices": [
+            { "text": "Se il bene giuridico tutelato è il domicilio informatico" },
+            { "text": "Se il bene giuridico tutelato è l'integrità fisica dell'hardware" },
+            { "text": "In nessun caso, perché rileva solo il codice sorgente" },
+            { "text": "Se il bene giuridico tutelato è la riservatezza dei dati" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz4_q19",
+          "text": "Quale condotta e quale pena caratterizzano il danneggiamento comune ex art. 635 c.p.?",
+          "choices": [
+            { "text": "Distruzione o deterioramento senza violenza; reclusione fino a 1 anno" },
+            { "text": "Distruggere, disperdere, deteriorare o rendere inservibili cose mobili o immobili altrui con violenza, minaccia o in occasione di art. 331 c.p.; reclusione da 6 mesi a 3 anni" },
+            { "text": "Copiatura non autorizzata di dati altrui; sola multa fino a 10.000 euro" },
+            { "text": "Alterazione colposa di sistemi informatici; arresto fino a 2 anni" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz4_q20",
+          "text": "Perché l'art. 635 c.p. risulta problematico se applicato ai danni a dati e programmi?",
+          "choices": [
+            { "text": "Perché non si applica ai reati commessi tramite internet da cittadini italiani" },
+            { "text": "Perché riguarda esclusivamente gli immobili di proprietà statale" },
+            { "text": "Perché presuppone l'esistenza di una cosa materiale, mentre dati e programmi sono entità immateriali" },
+            { "text": "Perché è stato abrogato interamente nel 2024 senza sostituzione" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz4_q21",
+          "text": "Con la L. 90/2024, da quale articolo è stato sostituito l'abrogato art. 615-quinquies c.p.?",
+          "choices": [
+            { "text": "Art. 635-quater.1 c.p." },
+            { "text": "Art. 640-ter c.p." },
+            { "text": "Art. 493-ter c.p." },
+            { "text": "Art. 171-bis L.d.A." }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz4_q22",
+          "text": "Quale pena prevede il nuovo art. 635-quater.1 c.p. (introdotta con L. 90/2024) per chi detiene, diffonde o installa strumenti destinati al danneggiamento di sistemi informatici?",
+          "choices": [
+            { "text": "Solo una sanzione amministrativa pecuniaria fino a € 5.000" },
+            { "text": "Reclusione da 1 a 6 anni senza multa" },
+            { "text": "Arresto fino a 6 mesi o ammenda fino a € 1.000" },
+            { "text": "Reclusione fino a 2 anni e multa fino a € 10.329, come reato di pericolo con dolo specifico" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz4_q23",
+          "text": "Quale tra le seguenti condotte rientra nell'indebito utilizzo di carte di pagamento (art. 493-ter c.p.)?",
+          "choices": [
+            { "text": "Prelievo di denaro (anche oltre il saldo), acquisti online o offline, operazioni non previste da contratto e impiego di carte false o altrui" },
+            { "text": "Solo il prelievo in contanti allo sportello ATM con carta clonata" },
+            { "text": "Unicamente il trasferimento di denaro tramite bonifico cartaceo" },
+            { "text": "Solo l'uso non autorizzato di valute virtuali su exchange esteri" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz4_q24",
+          "text": "Quale posizione sostiene l'orientamento restrittivo (minoritario) richiamato a proposito della Sentenza Casani?",
+          "choices": [
+            { "text": "Che qualunque accesso a un sistema aziendale costituisce sempre accesso abusivo" },
+            { "text": "Che l'accesso è lecito finché effettuato da soggetto abilitato anche per fini estranei, mentre l'illiceità emerge semmai nei reati successivi" },
+            { "text": "Che i dipendenti non possono mai rispondere ai sensi dell'art. 615-ter c.p. neppure se violano i divieti scritti" },
+            { "text": "Che la permanenza abusiva si applica solo alle reti pubbliche" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz4_q25",
+          "text": "Che cosa punisce esattamente l'art. 615-quater c.p.?",
+          "choices": [
+            { "text": "La sola pubblicazione online di notizie protette da segreto aziendale" },
+            { "text": "L'uso colposo di una password debole da parte dell'amministratore di sistema" },
+            { "text": "Il procurarsi, detenere, diffondere, installare o comunicare abusivamente codici, strumenti hardware/software o istruzioni idonee ad accedere a un sistema protetto" },
+            { "text": "La distruzione fisica di un server con violenza o minaccia" }
+          ],
+          "correctIndexes": [2]
+        }
+      ]
+    },
+    {
+      "id": "quiz5",
+      "title": "Modulo 5 - Diritto d'autore su software/banche dati e privacy (31 domande)",
+      "questions": [
+        {
+          "id": "quiz5_q1",
+          "text": "Come è tutelato il software ai sensi della L. 633/1941 (L.d.A.)?",
+          "choices": [
+            { "text": "Come brevetto industriale valido solo per le interfacce grafiche" },
+            { "text": "Come opera dell'ingegno di tipo letterario, se frutto di creatività (codice sorgente e codice oggetto)" },
+            { "text": "Come marchio registrato limitato al formato dei file" },
+            { "text": "Esclusivamente attraverso il diritto sui generis del costitutore" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz5_q2",
+          "text": "Secondo la CGUE, quale tra i seguenti elementi del software NON è protetto dal diritto d'autore?",
+          "choices": [
+            { "text": "Il codice sorgente originale" },
+            { "text": "Il codice oggetto compilato" },
+            { "text": "Le funzionalità, il linguaggio di programmazione e il formato dei file di dati" },
+            { "text": "La struttura espressiva creativa del programma" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz5_q3",
+          "text": "A quali condizioni è legittimo sviluppare un software con output simili a quelli di un altro programma protetto?",
+          "choices": [
+            { "text": "Sviluppo autonomo, nessun accesso al codice sorgente e assenza di copie strutturali" },
+            { "text": "Basta cambiare i nomi delle variabili nel codice sorgente copiato" },
+            { "text": "È sempre vietato anche se il programma è scritto da zero" },
+            { "text": "È lecito solo se il nuovo software viene distribuito gratuitamente senza licenza" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz5_q4",
+          "text": "Cosa stabilisce l'art. 64-quater L.d.A. in merito alle clausole contrattuali contrarie alla riproduzione del codice per interoperabilità?",
+          "choices": [
+            { "text": "Sono valide se accettate per iscritto dal licenziatario" },
+            { "text": "Sono annullabili solo dopo autorizzazione del Garante Privacy" },
+            { "text": "Sospendono la licenza fino al pagamento di una royalty aggiuntiva" },
+            { "text": "Sono nulle" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz5_q5",
+          "text": "Quale limite si applica alle informazioni ottenute tramite la riproduzione consentita dall'art. 64-quater L.d.A.?",
+          "choices": [
+            { "text": "Possono essere vendute liberamente a terzi concorrenti" },
+            { "text": "Non possono essere usate per altri scopi, comunicate a terzi (salvo necessità) o impiegate per sviluppare software sostanzialmente simili" },
+            { "text": "Devono essere pubblicate integralmente online entro 72 ore" },
+            { "text": "Possono essere usate per eludere le protezioni tecniche del software" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz5_q6",
+          "text": "Quali pene prevede l'art. 171-bis L.d.A. nei casi di rilevante gravità per la duplicazione abusiva di software a fini di profitto?",
+          "choices": [
+            { "text": "Reclusione da 6 mesi a 3 anni e multa da € 2.582 a € 15.493" },
+            { "text": "Sola sanzione amministrativa proporzionale al fatturato" },
+            { "text": "Reclusione non inferiore a 2 anni e multa non inferiore a € 15.493" },
+            { "text": "Arresto fino a 1 anno e ammenda fino a € 10.329" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz5_q7",
+          "text": "Cosa si intende esattamente per 'duplicazione abusiva' secondo la legge sul diritto d'autore?",
+          "choices": [
+            { "text": "La produzione in serie di copie identiche del software, anche parziali ma operative in modo autonomo, senza consenso del titolare" },
+            { "text": "La sola copia di backup personale eseguita dal legittimo licenziatario" },
+            { "text": "La lettura del codice sorgente a scopo di studio teorico" },
+            { "text": "L'uso di formati file compatibili con altri programmi" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz5_q8",
+          "text": "Quale presunzione deriva dalla presenza del contrassegno SIAE su un software commercializzato?",
+          "choices": [
+            { "text": "Esclude qualsiasi tutela di diritto d'autore sul programma" },
+            { "text": "Garantisce che il software sia open source" },
+            { "text": "Impedisce al licenziatario qualsiasi forma di interoperabilità" },
+            { "text": "Fa presumere la liceità del software" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz5_q9",
+          "text": "Quando una banca dati è protetta come opera dell'ingegno (creativa) ai sensi dell'art. 1 L.d.A.?",
+          "choices": [
+            { "text": "Quando ha comportato un ingente investimento economico anche senza originalità" },
+            { "text": "Quando presenta originalità e creatività nella scelta o disposizione dei contenuti" },
+            { "text": "Quando contiene almeno 10.000 record personali" },
+            { "text": "Sempre e automaticamente se gestita tramite un DBMS relazionale" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz5_q10",
+          "text": "Chi è il titolare del diritto sui generis (artt. 102-bis e 102-ter L.d.A.) su una banca dati e quali attività può vietare?",
+          "choices": [
+            { "text": "L'autore creativo; può vietare solo la traduzione del software" },
+            { "text": "Il responsabile del trattamento; può vietare la pseudonimizzazione" },
+            { "text": "Il costitutore che ha investito nella banca dati; può vietare l'estrazione e il reimpiego" },
+            { "text": "Il Garante per la protezione dei dati personali; può vietare la conservazione dei dati" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz5_q11",
+          "text": "Quale tra queste condotte costituisce reato ai sensi dell'art. 171-bis, comma 2 L.d.A.?",
+          "choices": [
+            { "text": "Estrarre o reimpiegare contenuti di banche dati protette da diritto sui generis (o distribuire banche dati prive di contrassegno SIAE a fini di profitto)" },
+            { "text": "Consultare pubblicamente una banca dati gratuita messa online dal titolare" },
+            { "text": "Realizzare autonomamente una banca dati partendo da dati pubblici senza estrazioni illecite" },
+            { "text": "Esercitare il diritto di accesso ai propri dati personali" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz5_q12",
+          "text": "Qual è l'oggetto principale di tutela del Codice della Privacy (D.lgs. 196/2003)?",
+          "choices": [
+            { "text": "La sola sicurezza fisica dei data center pubblici" },
+            { "text": "Il monopolio economico degli operatori di telecomunicazioni" },
+            { "text": "La durata della conservazione del codice sorgente aziendale" },
+            { "text": "Diritti e libertà fondamentali e dignità dell'interessato, con riferimento a riservatezza, identità personale e protezione dei dati personali" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz5_q13",
+          "text": "Secondo il GDPR, che cosa si intende per 'dato personale'?",
+          "choices": [
+            { "text": "Solo il nome, cognome e codice fiscale registrati in anagrafe" },
+            { "text": "Qualsiasi informazione riguardante una persona fisica identificata o identificabile, anche indirettamente" },
+            { "text": "Unicamente i dati sanitari e giudiziari di una società per azioni" },
+            { "text": "Qualsiasi dato anonimo aggregato a fini statistici" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz5_q14",
+          "text": "Quale differenza distingue il titolare dal responsabile del trattamento nel GDPR?",
+          "choices": [
+            { "text": "Il titolare è sempre il Garante; il responsabile è il giudice" },
+            { "text": "Il responsabile decide finalità e mezzi; il titolare esegue semplici backup" },
+            { "text": "Il titolare decide finalità e mezzi del trattamento; il responsabile tratta i dati per conto del titolare" },
+            { "text": "Non esiste distinzione giuridica tra i due ruoli" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz5_q15",
+          "text": "Quando un errato trattamento di dati personali integra un reato informatico?",
+          "choices": [
+            { "text": "Quando la violazione è commessa con strumenti informatici o il trattamento illecito avviene in un contesto digitale" },
+            { "text": "Sempre, anche quando riguarda una violazione meramente amministrativa su carta" },
+            { "text": "Solo quando coinvolge dati di oltre un milione di cittadini" },
+            { "text": "Esclusivamente se i dati sono stati trasferiti fuori dall'Unione Europea" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz5_q16",
+          "text": "Quale tra i seguenti NON rientra tra i diritti dell'interessato previsti dal GDPR?",
+          "choices": [
+            { "text": "Accesso ai dati e cancellazione (oblio)" },
+            { "text": "Portabilità e opposizione al trattamento" },
+            { "text": "Limitazione, reclamo all'autorità e ricorso giurisdizionale" },
+            { "text": "Diritto di imporre personalmente sanzioni penali al titolare" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz5_q17",
+          "text": "Che cosa esprime il principio di 'privacy by default'?",
+          "choices": [
+            { "text": "L'obbligo di crittografare tutti i file in formato proprietario" },
+            { "text": "Che per impostazione predefinita devono essere trattati solo i dati necessari, per tempo e accessibilità strettamente limitati" },
+            { "text": "Che il consenso può essere considerato sempre prestato in via presunta" },
+            { "text": "La possibilità di raccogliere dati in eccesso purché poi cancellati entro un anno" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz5_q18",
+          "text": "Entro quanto tempo il titolare deve notificare un data breach all'autorità di controllo (es. Garante), salvo assenza di rischio per gli interessati?",
+          "choices": [
+            { "text": "Entro 24 ore" },
+            { "text": "Entro 15 giorni" },
+            { "text": "Entro 72 ore dalla conoscenza della violazione" },
+            { "text": "Entro 30 giorni dalla chiusura dell'esercizio" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz5_q19",
+          "text": "In caso di data breach con rischio elevato per gli interessati, quando il titolare può omettere di informarli direttamente?",
+          "choices": [
+            { "text": "Se i dati sono cifrati, se sono state adottate misure correttive efficaci o se la comunicazione risulta sproporzionata" },
+            { "text": "Ogni volta che la violazione è avvenuta in modo accidentale anziché doloso" },
+            { "text": "Quando i dati violati riguardano dipendenti dell'azienda" },
+            { "text": "Sempre, perché basta informare internamente il responsabile IT" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz5_q20",
+          "text": "Quando è obbligatoria una PIA (Privacy Impact Assessment)?",
+          "choices": [
+            { "text": "Per qualunque invio di newsletter a clienti esistenti" },
+            { "text": "Solo quando si utilizza un software privo di contrassegno SIAE" },
+            { "text": "Esclusivamente in seguito a un data breach già avvenuto" },
+            { "text": "In caso di profilazione automatizzata con effetti giuridici o trattamenti su larga scala di dati particolari o giudiziari" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz5_q21",
+          "text": "Come funziona la pseudonimizzazione?",
+          "choices": [
+            { "text": "Cancella irreversibilmente ogni traccia statistica del dato" },
+            { "text": "Separa l'identificativo personale dal dato, rendendo la persona non direttamente riconoscibile senza ulteriori informazioni conservate separatamente" },
+            { "text": "Pubblica i dati personali su una rete aperta per garantirne la trasparenza" },
+            { "text": "Consiste nella verifica preventiva del Garante prima di installare telecamere" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz5_q22",
+          "text": "Che natura giuridica ha il Garante per la protezione dei dati personali?",
+          "choices": [
+            { "text": "Una sezione penale della Corte di Cassazione" },
+            { "text": "Un ufficio dipendente dal Ministero dello Sviluppo Economico" },
+            { "text": "Un'autorità amministrativa indipendente italiana" },
+            { "text": "Un consorzio privato tra provider di telecomunicazioni" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz5_q23",
+          "text": "Quali pene prevede l'art. 167 del Codice Privacy (trattamento illecito di dati) rispettivamente per violazioni del Codice e per dati particolari o trasferimenti illeciti?",
+          "choices": [
+            { "text": "6 mesi – 1 anno e 6 mesi; 1 – 3 anni" },
+            { "text": "3 mesi – 2 anni; 1 – 4 anni" },
+            { "text": "1 – 4 anni; 1 – 6 anni" },
+            { "text": "Fino a 1 anno; 6 mesi – 3 anni" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz5_q24",
+          "text": "Quale reato è punito con la reclusione da 1 a 6 anni dopo il decreto di adeguamento al GDPR?",
+          "choices": [
+            { "text": "Inosservanza dei provvedimenti del Garante (art. 170)" },
+            { "text": "Interruzione intenzionale di procedimenti del Garante (art. 168)" },
+            { "text": "Acquisizione fraudolenta su larga scala (art. 167-ter)" },
+            { "text": "Comunicazione o diffusione illecita su larga scala di archivi automatizzati (art. 167-bis)" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz5_q25",
+          "text": "In tema di controlli illeciti sui lavoratori (art. 171 Codice Privacy), cosa hanno affermato Cass. 22148/2017 e Cass. 3255/2021?",
+          "choices": [
+            { "text": "Che il consenso dei lavoratori rende sempre lecito il controllo a distanza senza accordi sindacali" },
+            { "text": "Che il solo consenso dei lavoratori non è sufficiente e basta la possibilità tecnica di controllo per configurare l'illiceità" },
+            { "text": "Che il reato si configura solo dopo un concreto nocumento patrimoniale" },
+            { "text": "Che i controlli tramite videosorveglianza non rientrano nell'art. 171" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz5_q26",
+          "text": "Quali condizioni devono ricorrere per riprodurre il codice di un software ai fini dell'interoperabilità ai sensi dell'art. 64-quater L.d.A.?",
+          "choices": [
+            { "text": "Opera svolta dal licenziatario o soggetto autorizzato, informazioni non già facilmente accessibili e uso limitato alle parti necessarie" },
+            { "text": "Autorizzazione scritta del titolare, pagamento di un indennizzo e deposito presso la SIAE" },
+            { "text": "Riproduzione integrale dell'intero programma e pubblicazione del codice sorgente" },
+            { "text": "Finalità commerciale di realizzare un prodotto identico più economico" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz5_q27",
+          "text": "Quale pena base prevede l'art. 171-bis L.d.A. per chi duplica abusivamente software a fini di profitto (al di fuori dei casi di rilevante gravità)?",
+          "choices": [
+            { "text": "Reclusione da 1 a 6 anni e multa fino a € 10.329" },
+            { "text": "Reclusione da 3 mesi a 2 anni senza pena pecuniaria" },
+            { "text": "Reclusione da 6 mesi a 3 anni e multa da € 2.582 a € 15.493" },
+            { "text": "Sola ammenda fino a € 5.000" }
+          ],
+          "correctIndexes": [2]
+        },
+        {
+          "id": "quiz5_q28",
+          "text": "Che cosa impone il principio di 'privacy by design'?",
+          "choices": [
+            { "text": "Di notificare i data breach soltanto agli interessati dopo 30 giorni" },
+            { "text": "Di raccogliere preventivamente tutti i dati disponibili per futuri controlli statistici" },
+            { "text": "Di delegare sempre al responsabile IT la scelta delle finalità del trattamento" },
+            { "text": "Di integrare la protezione dei dati personali già in fase di progettazione di sistemi, servizi e processi tramite misure tecniche e organizzative preventive" }
+          ],
+          "correctIndexes": [3]
+        },
+        {
+          "id": "quiz5_q29",
+          "text": "Quale pena prevede l'art. 167-ter del Codice Privacy per l'acquisizione fraudolenta su larga scala di archivi contenenti dati personali (a fini di profitto o danno)?",
+          "choices": [
+            { "text": "Reclusione da 3 mesi a 2 anni" },
+            { "text": "Reclusione da 1 a 4 anni" },
+            { "text": "Reclusione da 1 a 6 anni" },
+            { "text": "Reclusione fino a 1 anno" }
+          ],
+          "correctIndexes": [1]
+        },
+        {
+          "id": "quiz5_q30",
+          "text": "Quali pene distingue l'art. 168 del Codice Privacy (falsità o interruzione dinanzi al Garante)?",
+          "choices": [
+            { "text": "Dichiarazioni o atti falsi: reclusione da 6 mesi a 3 anni; interruzione intenzionale di procedimenti: reclusione fino a 1 anno" },
+            { "text": "Entrambe le condotte sono punite con la reclusione da 1 a 6 anni" },
+            { "text": "Dichiarazioni false: solo multa; interruzione: reclusione da 2 a 5 anni" },
+            { "text": "Dichiarazioni false: fino a 6 mesi; interruzione: da 1 a 4 anni" }
+          ],
+          "correctIndexes": [0]
+        },
+        {
+          "id": "quiz5_q31",
+          "text": "Quale pena e quale regime di procedibilità caratterizzano l'art. 170 del Codice Privacy (inosservanza dei provvedimenti del Garante con concreto nocumento)?",
+          "choices": [
+            { "text": "Reclusione da 1 a 4 anni, procedibile d'ufficio" },
+            { "text": "Reclusione da 6 mesi a 3 anni, procedibile solo su richiesta del Garante" },
+            { "text": "Reclusione da 3 mesi a 2 anni, procedibile su querela della persona offesa" },
+            { "text": "Sola sanzione amministrativa pecuniaria" }
+          ],
+          "correctIndexes": [2]
+        }
+      ]
+    }
+  ]
+}
